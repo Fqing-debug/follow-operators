@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "type": "rss",
+      "url": "https://news.ycombinator.com/rss",
+      "tags": ["operators", "tools", "discussion"],
+      "enabled": false
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison's Weblog",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "tags": ["ai", "tools", "engineering"],
+      "enabled": true
+    },
+    {
+      "id": "andrewchen",
+      "name": "Andrew Chen",
+      "type": "rss",
+      "url": "https://andrewchen.com/feed/",
+      "tags": ["growth", "startups", "product"],
+      "enabled": true
+    },
+    {
+      "id": "latent-space",
+      "name": "Latent Space",
+      "type": "rss",
+      "url": "https://www.latent.space/feed",
+      "tags": ["ai", "engineering", "operators"],
+      "enabled": true
+    },
+    {
+      "id": "swyx",
+      "name": "swyx.io",
+      "type": "rss",
+      "url": "https://www.swyx.io/rss.xml",
+      "tags": ["ai", "operators", "learning-in-public"],
+      "enabled": true
+    },
+    {
+      "id": "paul-graham",
+      "name": "Paul Graham Essays",
+      "type": "rss",
+      "url": "https://www.aaronsw.com/2002/feeds/pgessays.rss",
+      "tags": ["startups", "product", "operators"],
+      "enabled": false
+    }
+  ]
+}
